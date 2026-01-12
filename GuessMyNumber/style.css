@@ -8,3 +8,8 @@ html{
     font-size: 63%;
     box-sizing: border-box;
 }
+
+body{
+    color: #eee;
+    background-color: #222;
+}
