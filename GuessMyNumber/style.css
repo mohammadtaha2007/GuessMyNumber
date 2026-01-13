@@ -85,3 +85,8 @@ h1{
 .message{
     font-size: 35px;
 }
+
+.hint{
+    display: flex;
+    font-size: 35px;
+}
