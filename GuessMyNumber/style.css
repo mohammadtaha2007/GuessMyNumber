@@ -103,3 +103,8 @@ h1{
     background-color: lightgreen;
     padding: 10px;
 }
+
+.lable-score{
+    margin: 10px 0px;   
+    font-size: 25px; 
+}
