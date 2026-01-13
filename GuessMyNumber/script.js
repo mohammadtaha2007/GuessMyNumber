@@ -8,3 +8,6 @@ console.log(secretNum);
 
 // Let Score
 let score = 20;
+
+// Let HighScore
+let highscore = 0;
