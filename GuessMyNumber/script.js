@@ -11,3 +11,11 @@ let score = 20;
 
 // Let HighScore
 let highscore = 0;
+
+// Select Check Button
+document.querySelector(".check")
+  // Adding Click Event Handler
+  .addEventListener("click", function () {
+    const guess = Number(document.querySelector(".guess").value);
+    console.log(guess);
+  });
