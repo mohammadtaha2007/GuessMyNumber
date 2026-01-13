@@ -18,4 +18,8 @@ document.querySelector(".check")
   .addEventListener("click", function () {
     const guess = Number(document.querySelector(".guess").value);
     console.log(guess);
+    // If No Number in The Input
+    if (!guess) {
+      document.querySelector(".message").textContent = "There Is No Number🚫";
+    }
   });
