@@ -97,3 +97,9 @@ h1{
     width: 100px;
     height: 100px;
 }
+
+.check{
+    margin: 10px;
+    background-color: lightgreen;
+    padding: 10px;
+}
