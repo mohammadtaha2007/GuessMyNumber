@@ -41,9 +41,7 @@ document
     } else if (guess > secretNum) {
       // Continue When Score is Higher than 1
       if (score > 1) {
-        document.querySelector(
-          ".message"
-        ).textContent = `Correct Number Is Lower than ${guess}📈`;
+        document.querySelector(".message").textContent = `Correct Number Is Lower than ${guess}📈`;
         score--;
         document.querySelector(".score").textContent = score;
 
@@ -61,9 +59,7 @@ document
     } else if (guess < secretNum) {
       // Continue When Score is Higher than 1
       if (score > 1) {
-        document.querySelector(
-          ".message"
-        ).textContent = `Correct Number Is Higher than ${guess}📉`;
+        document.querySelector(".message").textContent = `Correct Number Is Higher than ${guess}📉`;
         score--;
         document.querySelector(".score").textContent = score;
 
