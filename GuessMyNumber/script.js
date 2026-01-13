@@ -13,7 +13,8 @@ let score = 20;
 let highscore = 0;
 
 // Select Check Button
-document.querySelector(".check")
+document
+  .querySelector(".check")
   // Adding Click Event Handler
   .addEventListener("click", function () {
     const guess = Number(document.querySelector(".guess").value);
@@ -24,7 +25,8 @@ document.querySelector(".check")
 
       // If Guessed Number Is Ture
     } else if (guess === secretNum) {
-      document.querySelector(".message").textContent = "This Is Correct Number✅";
+      document.querySelector(".message").textContent =
+        "This Is Correct Number✅";
       document.querySelector(".number").textContent = secretNum;
       document.querySelector("body").style.backgroundColor = "green";
       document.querySelector(".number").style.width = "30rem";
@@ -39,7 +41,9 @@ document.querySelector(".check")
     } else if (guess > secretNum) {
       // Continue When Score is Higher than 1
       if (score > 1) {
-        document.querySelector(".message").textContent = `Correct Number Is Lower than ${guess}📈`;
+        document.querySelector(
+          ".message"
+        ).textContent = `Correct Number Is Lower than ${guess}📈`;
         score--;
         document.querySelector(".score").textContent = score;
 
@@ -70,7 +74,7 @@ document.querySelector(".check")
       }
     }
   });
-  
+
 // Reset Game Parameters By Again Button
 document.querySelector(".again").addEventListener("click", function () {
   score = 20;
