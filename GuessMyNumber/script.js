@@ -34,5 +34,23 @@ document.querySelector(".check")
         highscore = score;
         document.querySelector(".highscore").textContent = highscore;
       }
+
+      // If Guessed Number Is Higher
+    } else if (guess > secretNum) {
+      // Continue When Score is Higher than 1
+      if (score > 1) {
+        document.querySelector(".message").textContent = `Correct Number Is Lower than ${guess}📈`;
+        score--;
+        document.querySelector(".score").textContent = score;
+
+        // Losing When Score is 0
+      } else {
+        document.querySelector(".message").textContent = "You Lost The Game😞";
+        document.querySelector(".score").textContent = 0;
+        document.querySelector("body").style.backgroundColor = "red";
+        document.querySelector(".number").style.width = "30rem";
+      }
+
+    
     }
   });
