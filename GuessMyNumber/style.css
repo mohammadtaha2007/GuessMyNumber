@@ -90,3 +90,10 @@ h1{
     display: flex;
     font-size: 35px;
 }
+
+.guess{
+    display: flex;
+    font-size: 45px;
+    width: 100px;
+    height: 100px;
+}
