@@ -25,8 +25,8 @@ document
 
       // If Guessed Number Is Ture
     } else if (guess === secretNum) {
-      document.querySelector(".message").textContent =
-        "This Is Correct Number✅";
+      document.querySelector("h1").textContent = "You Guess Number🥳"
+      document.querySelector(".message").textContent = "This Is Correct Number✅";
       document.querySelector(".number").textContent = secretNum;
       document.querySelector("body").style.backgroundColor = "green";
       document.querySelector(".number").style.width = "30rem";
@@ -49,6 +49,8 @@ document
 
         // Losing When Score is 0
       } else {
+        document.querySelector("h1").textContent = "You Could not Guess😞"
+        document.querySelector(".number").textContent = secretNum;
         document.querySelector(".message").textContent = "You Lost The Game😞";
         document.querySelector(".score").textContent = 0;
         document.querySelector("body").style.backgroundColor = "red";
@@ -67,6 +69,8 @@ document
 
         // Losing When Score is 0
       } else {
+        document.querySelector("h1").textContent = "You Could not Guess😞"
+        document.querySelector(".number").textContent = secretNum;
         document.querySelector(".message").textContent = "You Lost The Game😞";
         document.querySelector(".score").textContent = 0;
         document.querySelector("body").style.backgroundColor = "red";
@@ -85,4 +89,5 @@ document.querySelector(".again").addEventListener("click", function () {
   document.querySelector(".guess").value = "";
   document.querySelector("body").style.backgroundColor = "#222";
   document.querySelector(".number").style.width = "15rem";
+  document.querySelector("h1").textContent = "Guess My Number!"
 });
