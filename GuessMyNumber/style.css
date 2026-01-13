@@ -14,101 +14,101 @@ body {
   background-color: #222;
 }
 
-header{
-    position: relative;
-    height: 35vh;
-    border-bottom: 7px solid #eee;
+header {
+  position: relative;
+  height: 35vh;
+  border-bottom: 7px solid #eee;
 }
 
 main {
-    height: 65vh;
-    color: #eee;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
+  height: 65vh;
+  color: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
 }
 
-.left{
-    width: 53rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.left {
+  width: 53rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.right{
-    width: 53rem;
-    font-size: 2rem;
+.right {
+  width: 53rem;
+  font-size: 2rem;
 }
 
-h1{
-    font-size: 4rem;
-    text-align: center;
-    position: absolute;
-    width: 100%;
-    top: 52%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+h1 {
+  font-size: 4rem;
+  text-align: center;
+  position: absolute;
+  width: 100%;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
-.number{
-    background-color: #eee;
-    color: #333;
-    font-size: 6rem;
-    width: 15rem;
-    padding: 3rem 0rem;
-    text-align: center;
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translate(-50% , 50%);
+.number {
+  background-color: #eee;
+  color: #333;
+  font-size: 6rem;
+  width: 15rem;
+  padding: 3rem 0rem;
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
 }
 
-.between{
-    font-size: 45px;
-    margin: 20px;
-    display: flex;
-    position: absolute;
-    right: 0;
-    top: 0;    
+.between {
+  font-size: 45px;
+  margin: 20px;
+  display: flex;
+  position: absolute;
+  right: 0;
+  top: 0;
 }
 
-.again{
-    font-size: 45px;
-    padding: 10px;
-    margin: 15px;
-    display: flex;
-    position: absolute;
-    left: 0;
-    top: 0; 
+.again {
+  font-size: 45px;
+  padding: 10px;
+  margin: 15px;
+  display: flex;
+  position: absolute;
+  left: 0;
+  top: 0;
 }
 
-.message{
-    font-size: 35px;
+.message {
+  font-size: 35px;
 }
 
-.hint{
-    display: flex;
-    font-size: 35px;
+.hint {
+  display: flex;
+  font-size: 35px;
 }
 
-.guess{
-    display: flex;
-    font-size: 45px;
-    width: 100px;
-    height: 100px;
+.guess {
+  display: flex;
+  font-size: 45px;
+  width: 100px;
+  height: 100px;
 }
 
-.check{
-    margin: 10px;
-    background-color: lightgreen;
-    padding: 10px;
+.check {
+  margin: 10px;
+  background-color: lightgreen;
+  padding: 10px;
 }
 
-.lable-score{
-    margin: 10px 0px;   
-    font-size: 25px; 
+.lable-score {
+  margin: 10px 0px;
+  font-size: 25px;
 }
 
-.lable-highscore{
-    font-size: 25px; 
+.lable-highscore {
+  font-size: 25px;
 }
