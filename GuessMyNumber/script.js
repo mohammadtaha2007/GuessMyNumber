@@ -70,3 +70,15 @@ document.querySelector(".check")
       }
     }
   });
+  
+// Reset Game Parameters By Again Button
+document.querySelector(".again").addEventListener("click", function () {
+  score = 20;
+  secretNum = Math.trunc(Math.random() * 20 + 1);
+  document.querySelector(".score").textContent = score;
+  document.querySelector(".message").textContent = "Start Guessing...";
+  document.querySelector(".number").textContent = "?";
+  document.querySelector(".guess").value = "";
+  document.querySelector("body").style.backgroundColor = "#222";
+  document.querySelector(".number").style.width = "15rem";
+});
