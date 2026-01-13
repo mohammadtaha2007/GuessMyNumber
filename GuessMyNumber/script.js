@@ -21,5 +21,18 @@ document.querySelector(".check")
     // If No Number in The Input
     if (!guess) {
       document.querySelector(".message").textContent = "There Is No Number🚫";
+
+      // If Guessed Number Is Ture
+    } else if (guess === secretNum) {
+      document.querySelector(".message").textContent = "This Is Correct Number✅";
+      document.querySelector(".number").textContent = secretNum;
+      document.querySelector("body").style.backgroundColor = "green";
+      document.querySelector(".number").style.width = "30rem";
+
+      // Add HighScore To Code
+      if (score > highscore) {
+        highscore = score;
+        document.querySelector(".highscore").textContent = highscore;
+      }
     }
   });
