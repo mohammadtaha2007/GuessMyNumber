@@ -2,8 +2,11 @@
 
 // ************************
 
-// Const Random Number
-let secretNum = Math.trunc(Math.random() * 100 + 1);
+// Generate Random Number
+let randomNum = Math.trunc(Math.random() * 100 + 1);
+
+// Let Random Number
+let secretNum = randomNum;
 console.log(secretNum);
 
 // Let Score
@@ -12,21 +15,56 @@ let score = 50;
 // Let HighScore
 let highscore = 0;
 
+// ************************
+
+// Functions For Refactoring
+// .message
+const displayMessage = function(message) {
+  document.querySelector(".message").textContent = message;
+}; 
+
+// H1
+const h1Text = function(message) {
+  document.querySelector("h1").textContent = message;
+};
+
+// .number
+const hiddenNum = function(message){
+  document.querySelector(".number").textContent = message;
+}
+
+// bodyBackGroundColor
+const bodyBG = function(color){
+  document.querySelector("body").style.backgroundColor = color;
+}
+
+// .numberStyle
+const hiddenNumWidth = function(size){
+  document.querySelector(".number").style.width = size;
+}
+
+// .score
+const displayScore = function(message){
+  document.querySelector(".score").textContent = message
+}
+
+// ************************
+
 // Select Check Button
 document.querySelector(".check").addEventListener("click", function () {
   const guess = Number(document.querySelector(".guess").value);
   console.log(guess);
   // If No Number in The Input
   if (!guess) {
-    document.querySelector(".message").textContent = "There Is No Number🚫";
+    displayMessage("There Is No Number🚫");
 
     // If Guessed Number Is Ture
   } else if (guess === secretNum) {
-    document.querySelector("h1").textContent = "You Guess Number🥳";
-    document.querySelector(".message").textContent = "This Is Correct Number✅";
-    document.querySelector(".number").textContent = secretNum;
-    document.querySelector("body").style.backgroundColor = "green";
-    document.querySelector(".number").style.width = "30rem";
+    h1Text("You Guess Number🥳");
+    displayMessage("This Is Correct Number✅");
+    hiddenNum(secretNum);
+    bodyBG("green");
+    hiddenNumWidth("30rem");
 
     // Add HighScore To Code
     if (score > highscore) {
@@ -38,21 +76,21 @@ document.querySelector(".check").addEventListener("click", function () {
   } else if (guess !== secretNum) {
     // Continue When Score is Higher than 1
     if (score > 1) {
-      document.querySelector(".message").textContent =
+      displayMessage(
         guess > secretNum
           ? `Correct Number Is Lower than ${guess}📈`
-          : `Correct Number Is Higher than ${guess}📉`;
+          : `Correct Number Is Higher than ${guess}📉`);
       score--;
-      document.querySelector(".score").textContent = score;
+      displayScore(score);
 
       // Losing When Score is 0
     } else {
-      document.querySelector("h1").textContent = "You Could not Guess😞";
-      document.querySelector(".number").textContent = secretNum;
-      document.querySelector(".message").textContent = "You Lost The Game😞";
-      document.querySelector(".score").textContent = 0;
-      document.querySelector("body").style.backgroundColor = "red";
-      document.querySelector(".number").style.width = "30rem";
+      h1Text("You Could not Guess😞");
+      hiddenNum(secretNum);
+      displayMessage("You Lost The Game😞");
+      displayScore(0);
+      bodyBG("red");
+      hiddenNumWidth("30rem");
     }
   }
 });
@@ -60,12 +98,12 @@ document.querySelector(".check").addEventListener("click", function () {
 // Reset Game Parameters By Again Button
 document.querySelector(".again").addEventListener("click", function () {
   score = 50;
-  secretNum = Math.trunc(Math.random() * 100 + 1);
-  document.querySelector(".score").textContent = score;
-  document.querySelector(".message").textContent = "Start Guessing...";
-  document.querySelector(".number").textContent = "?";
+  secretNum = randomNum;
+  displayScore(score);
+  displayMessage("Start Guessing...");
+  hiddenNum("?");
   document.querySelector(".guess").value = "";
-  document.querySelector("body").style.backgroundColor = "#222";
-  document.querySelector(".number").style.width = "15rem";
-  document.querySelector("h1").textContent = " !";
+  bodyBG("#222");
+  hiddenNumWidth("15rem");
+  h1Text("Guess Number In The Box!");
 });
