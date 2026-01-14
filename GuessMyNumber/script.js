@@ -19,34 +19,34 @@ let highscore = 0;
 
 // Functions For Refactoring
 // .message
-const displayMessage = function(message) {
+const displayMessage = function (message) {
   document.querySelector(".message").textContent = message;
-}; 
+};
 
 // H1
-const h1Text = function(message) {
+const h1Text = function (message) {
   document.querySelector("h1").textContent = message;
 };
 
 // .number
-const hiddenNum = function(message){
+const hiddenNum = function (message) {
   document.querySelector(".number").textContent = message;
-}
+};
 
 // bodyBackGroundColor
-const bodyBG = function(color){
+const bodyBG = function (color) {
   document.querySelector("body").style.backgroundColor = color;
-}
+};
 
 // .numberStyle
-const hiddenNumWidth = function(size){
+const hiddenNumWidth = function (size) {
   document.querySelector(".number").style.width = size;
-}
+};
 
 // .score
-const displayScore = function(message){
-  document.querySelector(".score").textContent = message
-}
+const displayScore = function (message) {
+  document.querySelector(".score").textContent = message;
+};
 
 // ************************
 
@@ -79,7 +79,8 @@ document.querySelector(".check").addEventListener("click", function () {
       displayMessage(
         guess > secretNum
           ? `Correct Number Is Lower than ${guess}📈`
-          : `Correct Number Is Higher than ${guess}📉`);
+          : `Correct Number Is Higher than ${guess}📉`
+      );
       score--;
       displayScore(score);
 
