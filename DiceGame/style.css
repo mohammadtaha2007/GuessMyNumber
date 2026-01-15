@@ -57,3 +57,11 @@ main {
   letter-spacing: 2px;
   margin-bottom: 1.5rem;
 }
+
+.score {
+  font-size: 8rem;
+  font-weight: 300;
+  color: #ff4d6d;
+  text-shadow: 0 10px 30px rgba(255, 77, 109, 0.5);
+  margin-bottom: auto;
+}
