@@ -11,7 +11,7 @@ html {
 }
 
 body {
-  font-family: 'Nunito', sans-serif;
+  font-family: "Nunito", sans-serif;
   height: 100vh;
   background: linear-gradient(135deg, #141e30, #243b55);
   display: flex;
@@ -150,6 +150,6 @@ main {
   text-shadow: 0 0 20px rgba(255, 77, 109, 0.7);
 }
 
-.hidden{
+.hidden {
   display: none;
 }
