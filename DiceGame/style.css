@@ -125,3 +125,19 @@ main {
 .btn--hold {
   top: 46rem;
 }
+
+.dice {
+  position: absolute;
+  top: 17rem;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 10rem;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.dice:hover {
+  transform: translateX(-50%) rotate(15deg) scale(1.08);
+}
+
