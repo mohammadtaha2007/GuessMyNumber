@@ -141,3 +141,15 @@ main {
   transform: translateX(-50%) rotate(15deg) scale(1.08);
 }
 
+.player--winner {
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+}
+
+.player--winner .name {
+  color: #ff4d6d;
+  text-shadow: 0 0 20px rgba(255, 77, 109, 0.7);
+}
+
+.hidden{
+  display: none;
+}
