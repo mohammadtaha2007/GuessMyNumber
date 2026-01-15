@@ -65,3 +65,24 @@ main {
   text-shadow: 0 10px 30px rgba(255, 77, 109, 0.5);
   margin-bottom: auto;
 }
+
+.current {
+  width: 70%;
+  padding: 2.5rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  box-shadow: 0 20px 40px rgba(255, 77, 109, 0.4);
+  text-align: center;
+}
+
+.current-label {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 1rem;
+}
+
+.current-score {
+  font-size: 3.6rem;
+  font-weight: 700;
+}
