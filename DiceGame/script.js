@@ -30,3 +30,6 @@ const totalScore = [0 ,0];
 
 // Playing Game
 let playing = true;
+
+// Hide Dice
+diceElement.classList.add("hidden");
