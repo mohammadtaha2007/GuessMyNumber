@@ -42,3 +42,24 @@ const switchPlayer = function () {
     player0Element.classList.toggle("player--active");
     player1Element.classList.toggle("player--active");
 };
+
+// Roll Dice
+btnRollDice.addEventListener("click" , function(){
+    if (playing){
+
+        // Create Random Number
+        const dice = Math.trunc(Math.random() * 6) + 1;
+
+        // Show Dice
+        diceElement.classList.remove("hidden");
+        diceElement.src = `dice-${dice}.png`;
+
+        // Add To Currunt Score
+        if (dice !== 1){
+            curruntScore += dice;
+            document.getElementById(`current--${activePlayer}`).textContent = curruntScore;
+        } else {
+            switchPlayer();
+        }
+    }
+});
