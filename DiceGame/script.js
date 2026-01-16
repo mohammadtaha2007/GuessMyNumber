@@ -21,3 +21,6 @@ score1Element.textContent = 0;
 
 // Currunt Score
 let curruntScore = 0;
+
+// Active Player
+let activePlayer = 0;
