@@ -18,3 +18,6 @@ const btnHold = document.querySelector(".btn--hold");
 // Change Score To 0
 score0Element.textContent = 0;
 score1Element.textContent = 0;
+
+// Currunt Score
+let curruntScore = 0;
