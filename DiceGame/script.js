@@ -24,3 +24,6 @@ let curruntScore = 0;
 
 // Active Player
 let activePlayer = 0;
+
+// Total Score
+const totalScore = [0 ,0];
