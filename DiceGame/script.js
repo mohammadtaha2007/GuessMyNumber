@@ -27,3 +27,6 @@ let activePlayer = 0;
 
 // Total Score
 const totalScore = [0 ,0];
+
+// Playing Game
+let playing = true;
