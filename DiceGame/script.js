@@ -63,3 +63,26 @@ btnRollDice.addEventListener("click" , function(){
         }
     }
 });
+
+// Hold Score
+btnHold.addEventListener('click', function () {
+  if (playing) {
+    // Add current score to active player's Total Score
+    totalScore[activePlayer] += curruntScore;
+
+    document.getElementById(`score--${activePlayer}`).textContent = totalScore[activePlayer];
+
+    // Check if player's score is Bigger Than 100
+    if (totalScore[activePlayer] >= 100) {
+      // End game
+      playing = false;
+      diceElement.classList.add('hidden');
+
+      document.querySelector(`.player--${activePlayer}`).classList.add('player--winner');
+      documentquerySelector(`.player--${activePlayer}`).classList.remove('player--active');
+    } else {
+      // Switch to the next player
+      switchPlayer();
+    }
+  }
+});
