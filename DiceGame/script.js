@@ -33,3 +33,12 @@ let playing = true;
 
 // Hide Dice
 diceElement.classList.add("hidden");
+
+// Switch Player
+const switchPlayer = function () { 
+    document.getElementById(`current--${activePlayer}`).textContent = 0;
+    curruntScore = 0 ;
+    activePlayer = activePlayer === 0 ? 1 : 0;
+    player0Element.classList.toggle("player--active");
+    player1Element.classList.toggle("player--active");
+};
