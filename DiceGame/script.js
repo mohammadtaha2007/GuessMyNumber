@@ -26,7 +26,7 @@ let curruntScore = 0;
 let activePlayer = 0;
 
 // Total Score
-const totalScore = [0 ,0];
+let totalScore = [0 ,0];
 
 // Playing Game
 let playing = true;
@@ -85,4 +85,23 @@ btnHold.addEventListener('click', function () {
       switchPlayer();
     }
   }
+});
+
+// New Game
+btnNewGame.addEventListener('click', function () {
+  totalScore = [0, 0];
+  curruntScore = 0;
+  activePlayer = 0;
+  playing = true;
+
+  score0Element.textContent = 0;
+  score1Element.textContent = 0;
+  curruntScore0Element.textContent = 0;
+  curruntScore1Element.textContent = 0;
+
+  diceElement.classList.add('hidden');
+  player0Element.classList.remove('player--winner');
+  player1Element.classList.remove('player--winner');
+  player0Element.classList.add('player--active');
+  player1Element.classList.remove('player--active');
 });
