@@ -14,3 +14,7 @@ const diceElement = document.querySelector(".dice") ;
 const btnNewGame = document.querySelector(".btn--new");
 const btnRollDice = document.querySelector(".btn--roll");
 const btnHold = document.querySelector(".btn--hold");
+
+// Change Score To 0
+score0Element.textContent = 0;
+score1Element.textContent = 0;
