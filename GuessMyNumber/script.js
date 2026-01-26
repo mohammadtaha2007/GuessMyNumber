@@ -79,7 +79,7 @@ document.querySelector(".check").addEventListener("click", function () {
       displayMessage(
         guess > secretNum
           ? `Correct Number Is Lower than ${guess}📈`
-          : `Correct Number Is Higher than ${guess}📉`
+          : `Correct Number Is Higher than ${guess}📉`,
       );
       score--;
       displayScore(score);
@@ -99,7 +99,7 @@ document.querySelector(".check").addEventListener("click", function () {
 // Reset Game Parameters By Again Button
 document.querySelector(".again").addEventListener("click", function () {
   score = 50;
-  secretNum = randomNum;
+  secretNum = Math.trunc(Math.random() * 100 + 1);
   displayScore(score);
   displayMessage("Start Guessing...");
   hiddenNum("?");
